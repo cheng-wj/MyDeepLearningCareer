@@ -57,7 +57,7 @@ pip install torch torchvision --index-url https://mirror.nju.edu.cn/pytorch/whl/
 > （10-28 起的 S1–S4 档期已过且未执行，按「允许顺延、禁止回补」依次往后排。）
 
 - [ ] **00. Python 语法基础**（`Python基础/`，2026-11-04 起，先于 PyTorch）
-  - [ ] D1 程序与数据类型 → `d1_公差判定.py`（脚本已通过，视频待确认；分项状态见根目录推进表）
+  - [ ] D1 程序与数据类型 → `d1_公差判定.py`（整场已完成；状态见根目录推进表）
   - [ ] D2 分支循环 + 列表 → `d2_列表与切片.py`
   - [ ] D3 字符串 + 字典 → `d3_字典与表格.py`
   - [ ] D4 函数（默认参数 / `*args` / `**kwargs`）→ `d4_函数.py`
