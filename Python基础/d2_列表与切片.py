@@ -34,6 +34,22 @@ TODO:
 
 笔记：
   1.列表可以容纳不同类型的数据
+  2.最后一个元素的下标索引值可以是-1，倒数第二个是-2，以此类推
 """
 
 # TODO: 在下面写你的代码
+rhyme = [1, 2, 3, 4, 5, "上山打老虎"]
+for each in rhyme:
+    print(each)
+length = len(rhyme)
+print(length)
+print(rhyme[0:3])
+
+Test1 = [1, 2, 3, 4, 5]
+Test2 = [1, 2, 3, 4, 5]
+Test3 = [1, 2, 3, 4, 5]
+Test4 = [1, 2, 3, 4, 5]
+Test5 = [1, 2, 3, 4, 5]
+
+Test1.append(20)
+print(Test1)
