@@ -46,10 +46,16 @@ print(length)
 print(rhyme[0:3])
 
 Test1 = [1, 2, 3, 4, 5]
-Test2 = [1, 2, 3, 4, 5]
-Test3 = [1, 2, 3, 4, 5]
-Test4 = [1, 2, 3, 4, 5]
-Test5 = [1, 2, 3, 4, 5]
+Test2 = [11, 22, 33, 44, 55]
+Test3 = ["A", "b", "C", "D", "e"]
+Test4 = ["胡曼", "奇奇", "胡曼宝宝", "奇奇妈妈", "大王"]
+Test5 = [10, 20, 30, 40, 50]
 
 Test1.append(20)
 print(Test1)
+print(Test2[::-1])  # 反转列表
+
+result = []
+for x in Test4:
+    result.append(x * 2)
+print(result)
