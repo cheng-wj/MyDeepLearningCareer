@@ -132,3 +132,16 @@ z = copy.deepcopy(x)
 x[0][0] = 0
 print(y)  # [[0, 2, 3], [4, 5, 6], [7, 8, 9]]
 print(z)  # [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+
+# 列表推导式
+
+oho =[1,2,3,4,5]
+for i in range(len(oho)):
+    oho[i]=oho[i]*2
+print(oho)
+
+oho= [i *2 for i in oho]
+print(oho)
+
+x=[i+1 for i in range(10)]
+print(x)
